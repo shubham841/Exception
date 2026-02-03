@@ -1,9 +1,6 @@
-# IntelliJ
+# IntelliJ IDEA
 .idea/
 *.iml
 
 # Build output
 out/
-
-# OS
-.DS_Store
